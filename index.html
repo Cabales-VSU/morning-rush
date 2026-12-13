@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Morning Rush: This or That?</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="scene-bg" class="vn-screen">
+        <div id="bg-placeholder" class="bg-placeholder">
+            <span class="placeholder-badge">[ BACKGROUND IMAGE PLACEHOLDER ]</span>
+            <p id="bg-note">Scene artwork goes here</p>
+        </div>
+
+        <section id="title-screen" class="title-screen">
+            <div class="title-card">
+                <span class="title-kicker">AN INTERACTIVE SHORT STORY</span>
+                <h1 class="main-title">The Morning Rush:<br /><span>This or That?</span></h1>
+                <p class="title-tagline">One morning. Seven decisions. How will your day begin?</p>
+                <div class="title-actions">
+                    <button id="start-game-btn" class="start-btn" type="button">START</button>
+                    <button id="credits-btn" class="start-btn start-btn-secondary" type="button">CREDITS</button>
+                    <div class="title-sub-actions">
+                        <p id="endings-counter" class="endings-counter">Endings Discovered: 0 / 8</p>
+                        <button id="reset-endings-btn" class="credits-btn icon-reset-btn" type="button" title="Reset Discovered Endings"
+                            aria-label="Reset Discovered Endings"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="credits-modal" class="credits-modal" hidden>
+            <div class="credits-card">
+                <span class="title-kicker">PROJECT TEAM</span>
+                <h2 class="credits-title">Credits</h2>
+                <p class="credits-subtitle">The Morning Rush: This or That?</p>
+
+                <ul class="credits-list">
+                    <li>Dancil, Jezille Mae B.</li>
+                    <li>Joseph, Khris Julian F.</li>
+                    <li>Maranguit, Ashera Shane S.</li>
+                    <li>Ocampo, Aliyah I.</li>
+                    <li>Urbano, Reygilyn D.</li>
+                </ul>
+
+                <button id="close-credits-btn" class="start-btn close-credits-btn" type="button">BACK</button>
+            </div>
+        </section>
+
+        <div id="gameplay-ui" class="gameplay-ui" hidden>
+            <header class="top-hud">
+                <div id="scene-pill" class="hud-pill">PART 1</div>
+                <div class="hud-right">
+                    <div id="time-pill" class="hud-pill">6:00 AM</div>
+                    <button id="restart-btn" class="hud-pill restart-pill" type="button" title="Back to Title"
+                        aria-label="Back to Title"></button>
+                </div>
+            </header>
+
+            <main class="dialogue-wrapper">
+                <div class="dialogue-box">
+                    <div id="speaker-tag" class="speaker-tag">NARRATOR</div>
+
+                    <div class="dialogue-content">
+                        <div id="dialogue-text" class="dialogue-text"></div>
+                        <div id="choices-container" class="choices-stack"></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
